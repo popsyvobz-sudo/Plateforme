@@ -10,24 +10,12 @@
 
 </head>
 
-<script>
-function showGame(mode) {
-    const zone = document.getElementById("Zone-Jeu");
-
-    if (mode === "solo") {
-        zone.innerHTML = "<h2>Mode Solo</h2><p>Mini-jeu à venir...</p>";
-    }
-
-    if (mode === "deux") {
-        zone.innerHTML = "<h2>Mode Deux Joueurs</h2><p>Mini-jeu à venir...</p>";
-    }
-}
-</script>
-
 <body>
     <header>
         <h1>JEU</h1>
     </header>
+
+<script src="javasc.js"></script>
 
     <main> 
         <button onclick="showGame('solo')">Jeu à un</button>
